@@ -21,7 +21,7 @@ function NoteForm({
   return (
     <form
       onSubmit={handleSubmit}
-      className="flex gap-3 mb-6"
+      className="flex flex-col sm:flex-row gap-3 mb-6"
     >
       <input
         type="text"
@@ -30,7 +30,7 @@ function NoteForm({
         onChange={(e) =>
           setInput(e.target.value)
         }
-        className={`flex-1 rounded-lg px-4 py-2 outline-none focus:ring-2 focus:ring-blue-400 border ${
+        className={`w-full flex-1 rounded-lg px-4 py-3 outline-none focus:ring-2 focus:ring-blue-400 border ${
           darkMode
             ? "bg-[#0F172A] border-gray-700 text-white placeholder-gray-400"
             : "bg-white border-gray-300 text-black"
@@ -39,7 +39,7 @@ function NoteForm({
 
       <button
         type="submit"
-        className="bg-blue-500 text-white px-5 py-2 rounded-lg hover:bg-blue-600 transition"
+        className="w-full sm:w-auto bg-blue-500 text-white px-5 py-3 rounded-lg hover:bg-blue-600 transition font-medium"
       >
         Add Note
       </button>
